@@ -28,6 +28,11 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'OK', message: 'Prompt Generator Server is healthy' });
 });
 
+// Welcome root endpoint
+app.get('/', (req, res) => {
+  res.json({ message: 'Welcome to the PromptAI API Server. Status: Running.' });
+});
+
 // Start Server
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
